@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nakarahaikara-hp.netlify.app/sitemap.xml
